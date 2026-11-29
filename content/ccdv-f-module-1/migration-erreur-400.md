@@ -1,5 +1,14 @@
 ---
-tags: [theme:ccdv-f, theme:modeles, theme:raisonnement, theme:sampling, type:piege, niveau:fondation, lang:agnostique]
+tags:
+  [
+    theme:ccdv-f,
+    theme:modeles,
+    theme:raisonnement,
+    theme:sampling,
+    type:piege,
+    niveau:fondation,
+    lang:agnostique,
+  ]
 status: draft
 author: adrien
 sources:
