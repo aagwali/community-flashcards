@@ -1,0 +1,8 @@
+title: CCDV-F — Module 1
+description: >-
+  Fondamentaux pour la certification Claude Certified Developer Foundations :
+  tokens, fenêtre de contexte, sampling, non-déterminisme, evals, modèles,
+  raisonnement, modes de prompting et accès à l'API.
+maintainers:
+  - adrien
+order: 3
