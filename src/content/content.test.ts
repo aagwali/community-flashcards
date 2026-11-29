@@ -1,5 +1,6 @@
 import { readdirSync, readFileSync, statSync } from 'node:fs'
 import { join } from 'node:path'
+import { isDeepStrictEqual } from 'node:util'
 import { fileURLToPath } from 'node:url'
 import { describe, expect, it } from 'vitest'
 import { slugify } from '../domain/card'
@@ -36,24 +37,46 @@ const cardFiles: CardFile[] = deckSlugs.flatMap((deckSlug) =>
     })),
 )
 
+/**
+ * Chaque règle est un seul test, quel que soit le nombre de decks et de cartes :
+ * la suite garde une taille fixe, et un échec liste chaque fichier fautif avec
+ * son erreur.
+ */
+function problems<T extends { readonly path: string }>(
+  items: readonly T[],
+  check: (item: T) => readonly string[],
+): string[] {
+  return items.flatMap((item) => check(item).map((error) => `${item.path} : ${error}`))
+}
+
+const decks = deckSlugs.map((deckSlug) => ({ deckSlug, path: `content/${deckSlug}` }))
+
 describe('arborescence', () => {
   it('contient au moins un deck', () => {
     expect(deckSlugs.length).toBeGreaterThan(0)
   })
 
-  it.each(deckSlugs)('le deck "%s" est nommé en kebab-case', (deckSlug) => {
-    expect(deckSlug).toBe(slugify(deckSlug))
+  it('nomme chaque deck en kebab-case', () => {
+    expect(
+      problems(decks, ({ deckSlug }) => (deckSlug === slugify(deckSlug) ? [] : ['nom hors kebab-case'])),
+    ).toEqual([])
   })
 
-  it.each(deckSlugs)('le deck "%s" déclare un deck.yml valide', (deckSlug) => {
-    const path = join(CONTENT_ROOT, deckSlug, 'deck.yml')
-    const parsed = parseDeckManifest(readFileSync(path, 'utf8'))
-
-    expect(parsed.ok ? [] : parsed.errors).toEqual([])
+  it('donne à chaque deck un deck.yml valide', () => {
+    expect(
+      problems(decks, ({ deckSlug }) => {
+        const parsed = parseDeckManifest(readFileSync(join(CONTENT_ROOT, deckSlug, 'deck.yml'), 'utf8'))
+        return parsed.ok ? [] : parsed.errors
+      }),
+    ).toEqual([])
   })
 
-  it.each(deckSlugs)('le deck "%s" contient au moins une carte', (deckSlug) => {
-    expect(cardFiles.filter((card) => card.deckSlug === deckSlug).length).toBeGreaterThan(0)
+  it('met au moins une carte dans chaque deck', () => {
+    expect(
+      problems(decks, ({ deckSlug }) =>
+        cardFiles.some((card) => card.deckSlug === deckSlug) ? [] : ['aucune carte'],
+      ),
+    ).toEqual([])
   })
 })
 
@@ -62,27 +85,31 @@ describe('cartes', () => {
     expect(cardFiles.length).toBeGreaterThan(0)
   })
 
-  it.each(cardFiles.map((card) => [card.path, card] as const))('%s respecte le format', (_path, card) => {
-    const parsed = parseCardFile(card.raw, card.deckSlug, card.slug)
-
-    expect(parsed.ok ? [] : parsed.errors).toEqual([])
+  it('respecte le format pour chaque carte', () => {
+    expect(
+      problems(cardFiles, (card) => {
+        const parsed = parseCardFile(card.raw, card.deckSlug, card.slug)
+        return parsed.ok ? [] : parsed.errors
+      }),
+    ).toEqual([])
   })
 
-  it.each(cardFiles.map((card) => [card.path, card] as const))(
-    '%s porte un nom de fichier en kebab-case',
-    (_path, card) => {
-      expect(card.slug).toBe(slugify(card.slug))
-    },
-  )
+  it('nomme chaque fichier de carte en kebab-case', () => {
+    expect(
+      problems(cardFiles, (card) =>
+        card.slug === slugify(card.slug) ? [] : ['nom de fichier hors kebab-case'],
+      ),
+    ).toEqual([])
+  })
 
-  it.each(cardFiles.map((card) => [card.path, card] as const))(
-    '%s survit à un aller-retour de sérialisation',
-    (_path, card) => {
-      const parsed = parseCardFile(card.raw, card.deckSlug, card.slug)
-      if (!parsed.ok) return
-
-      const round = parseCardFile(serializeCard(parsed.value), card.deckSlug, card.slug)
-      expect(round.ok && round.value).toEqual(parsed.value)
-    },
-  )
+  it('fait survivre chaque carte à un aller-retour de sérialisation', () => {
+    expect(
+      problems(cardFiles, (card) => {
+        const parsed = parseCardFile(card.raw, card.deckSlug, card.slug)
+        if (!parsed.ok) return []
+        const round = parseCardFile(serializeCard(parsed.value), card.deckSlug, card.slug)
+        return round.ok && isDeepStrictEqual(round.value, parsed.value) ? [] : ['change après sérialisation']
+      }),
+    ).toEqual([])
+  })
 })
