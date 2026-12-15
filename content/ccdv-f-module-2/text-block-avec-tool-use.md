@@ -12,4 +12,4 @@ Claude renvoie dans un même tour un bloc `text` (« Je vais vérifier le solde 
 
 ## Réponse
 
-Le code doit **conserver tout le tableau `content`** du tour, bloc `text` compris, en l'ajoutant à l'historique. Retirer le `text` **corrompt le contexte** dont Claude dépend pour les tours suivants. La confusion à éviter : le `text` qui accompagne un appel d'outil n'est pas du bavardage jetable.
+Le code doit **conserver tout le tableau `content`** du tour, bloc `text` compris, en l'ajoutant à l'historique. Retirer le `text` **corrompt le contexte** dont Claude dépend pour les tours suivants. La confusion à éviter : le `text` qui accompagne un tool call n'est pas du bavardage jetable.

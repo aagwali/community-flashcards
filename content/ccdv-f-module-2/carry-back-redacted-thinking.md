@@ -8,7 +8,7 @@ sources:
 
 ## Question
 
-Dans une boucle d'outils, ton code reçoit un bloc `redacted_thinking` au contenu chiffré et illisible. Peux-tu le filtrer avant de renvoyer l'historique ?
+Dans une tool-use loop, ton code reçoit un bloc `redacted_thinking` au contenu chiffré et illisible. Peux-tu le filtrer avant de renvoyer l'historique ?
 
 ## Réponse
 

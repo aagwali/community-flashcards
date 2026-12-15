@@ -8,7 +8,7 @@ sources:
 
 ## Question
 
-Claude lance trois appels d'outils dans un même tour. Ton code les exécute en parallèle et renvoie les résultats dans l'ordre où ils se terminent. Comment Claude sait-il quel résultat répond à quel appel ?
+Claude lance trois tool calls dans un même tour. Ton code les exécute en parallèle et renvoie les résultats dans l'ordre où ils se terminent. Comment Claude sait-il quel résultat répond à quel appel ?
 
 ## Réponse
 

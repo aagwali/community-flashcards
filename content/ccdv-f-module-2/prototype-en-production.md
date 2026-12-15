@@ -8,7 +8,7 @@ sources:
 
 ## Question
 
-Ton intégration Claude passait tous ses tests en développement : prompt solide, appel d'outil qui marche, sessions courtes, entrées de test maîtrisées. Qu'est-ce que la production lui impose en plus ?
+Ton intégration Claude passait tous ses tests en développement : prompt solide, tool call qui marche, sessions courtes, entrées de test maîtrisées. Qu'est-ce que la production lui impose en plus ?
 
 ## Réponse
 

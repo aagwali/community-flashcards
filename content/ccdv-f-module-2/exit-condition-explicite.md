@@ -12,4 +12,4 @@ Une boucle d'agent ne s'arrête que quand Claude renvoie `end_turn`. Qu'est-ce q
 
 ## Réponse
 
-Une **exit condition explicite** : un critère d'arrêt qui **ne dépend pas de la bonne volonté de Claude**, par exemple un but vérifié par le code ou un plafond d'itérations. Sans elle, l'agent continue de demander des appels d'outils au-delà de ce que la tâche exige. La confusion à éviter : `end_turn` est un signal du modèle, pas une définition de « fini ».
+Une **exit condition explicite** : un critère d'arrêt qui **ne dépend pas de la bonne volonté de Claude**, par exemple un but vérifié par le code ou un plafond d'itérations. Sans elle, l'agent continue de demander des tool calls au-delà de ce que la tâche exige. La confusion à éviter : `end_turn` est un signal du modèle, pas une définition de « fini ».

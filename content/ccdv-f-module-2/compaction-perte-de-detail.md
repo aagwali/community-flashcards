@@ -8,7 +8,7 @@ sources:
 
 ## Question
 
-Deux sessions approchent de la limite de la fenêtre : une traduction au fil de l'eau avec des consignes claires, et un compte rendu de réunion rédigé sur plusieurs échanges. Où la compaction est-elle sûre ?
+Deux sessions approchent de la limite de la context window : une traduction au fil de l'eau avec des consignes claires, et un compte rendu de réunion rédigé sur plusieurs échanges. Où la compaction est-elle sûre ?
 
 ## Réponse
 

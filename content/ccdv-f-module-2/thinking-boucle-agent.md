@@ -8,7 +8,7 @@ sources:
 
 ## Question
 
-Un agent enchaîne plusieurs appels d'outils et choisit souvent le mauvais outil en cours de route. Où l'extended thinking aide-t-il, et comment le calibrer ?
+Un agent enchaîne plusieurs tool calls et choisit souvent le mauvais outil en cours de route. Où l'extended thinking aide-t-il, et comment le calibrer ?
 
 ## Réponse
 

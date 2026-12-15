@@ -8,7 +8,7 @@ sources:
 
 ## Question
 
-Une requête de 180 000 tokens tient dans la fenêtre, mais la génération atteint la limite en route. Que renvoie l'API, et que doit faire l'application pour continuer ?
+Une requête de 180 000 tokens tient dans la context window, mais la génération atteint la limite en route. Que renvoie l'API, et que doit faire l'application pour continuer ?
 
 ## Réponse
 

@@ -8,7 +8,7 @@ sources:
 
 ## Question
 
-Une équipe met un sous-agent à chaque étape d'un workflow court, parce que « bien organisés, ils ne coûtent presque rien ». Pourquoi est-ce une mauvaise idée ?
+Une équipe met un subagent à chaque étape d'un workflow court, parce que « bien organisés, ils ne coûtent presque rien ». Pourquoi est-ce une mauvaise idée ?
 
 ## Réponse
 

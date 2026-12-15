@@ -8,8 +8,8 @@ sources:
 
 ## Question
 
-Une erreur de validation de tool use apparaît sur une requête de relance. Ton équipe s'apprête à revoir le schéma de l'outil. Que vérifier d'abord ?
+Une erreur de validation de tool use apparaît sur une requête de retry. Ton équipe s'apprête à revoir le schéma de l'outil. Que vérifier d'abord ?
 
 ## Réponse
 
-**Si le tour précédent a été assemblé depuis un stream**, et s'il a été enregistré avant `message_stop`. Un `tool_use` tronqué par un stream interrompu fait échouer la requête **suivante**, pas celle qui l'a produit : l'erreur pointe le mauvais endroit. La confusion à éviter : l'erreur apparaît sur la relance, sa cause est en amont.
+**Si le tour précédent a été assemblé depuis un stream**, et s'il a été enregistré avant `message_stop`. Un `tool_use` tronqué par un stream interrompu fait échouer la requête **suivante**, pas celle qui l'a produit : l'erreur pointe le mauvais endroit. La confusion à éviter : l'erreur apparaît sur le retry, sa cause est en amont.

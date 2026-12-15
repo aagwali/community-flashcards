@@ -8,7 +8,7 @@ sources:
 
 ## Question
 
-Dans une boucle d'outils avec thinking actif, ton code retire les thinking blocks de l'historique pour économiser du contexte. La requête suivante est rejetée. Pourquoi, et que faire ?
+Dans une tool-use loop avec thinking actif, ton code retire les thinking blocks de l'historique pour économiser du contexte. La requête suivante est rejetée. Pourquoi, et que faire ?
 
 ## Réponse
 

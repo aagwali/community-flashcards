@@ -8,7 +8,7 @@ sources:
 
 ## Question
 
-Une application connecte cinq serveurs MCP « au cas où ». Une bonne part de la fenêtre de contexte est consommée avant le premier message. Pourquoi, et que faire ?
+Une application connecte cinq serveurs MCP « au cas où ». Une bonne part de la context window est consommée avant le premier message. Pourquoi, et que faire ?
 
 ## Réponse
 
