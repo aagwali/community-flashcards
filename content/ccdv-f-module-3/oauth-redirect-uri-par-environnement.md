@@ -3,12 +3,12 @@ tags: [theme:ccdv-f, theme:securite, type:piege, niveau:fondation, lang:agnostiq
 status: draft
 author: adrien
 sources:
-  - "Anthropic, CCDV-F module 3 — Enterprise integration: authentication, secrets, compliance and code modernization"
+  - 'Anthropic, CCDV-F module 3 — Enterprise integration: authentication, secrets, compliance and code modernization'
 ---
 
 ## Question
 
-Une intégration MCP authentifiée par OAuth a passé tous les tests en staging. En production, chaque connexion échoue avec un *redirect URI mismatch*. Que faut-il corriger, et que vérifier avant ?
+Une intégration MCP authentifiée par OAuth a passé tous les tests en staging. En production, chaque connexion échoue avec un _redirect URI mismatch_. Que faut-il corriger, et que vérifier avant ?
 
 ## Réponse
 

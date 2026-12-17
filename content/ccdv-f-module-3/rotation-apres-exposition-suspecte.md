@@ -3,7 +3,7 @@ tags: [theme:ccdv-f, theme:securite, type:piege, niveau:fondation, lang:agnostiq
 status: draft
 author: adrien
 sources:
-  - "Anthropic, CCDV-F module 3 — Enterprise integration: authentication, secrets, compliance and code modernization"
+  - 'Anthropic, CCDV-F module 3 — Enterprise integration: authentication, secrets, compliance and code modernization'
 ---
 
 ## Question

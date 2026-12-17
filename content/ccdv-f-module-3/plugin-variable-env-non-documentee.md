@@ -3,7 +3,7 @@ tags: [theme:ccdv-f, theme:claude-code, type:piege, niveau:fondation, lang:agnos
 status: draft
 author: adrien
 sources:
-  - "Anthropic, CCDV-F module 3 — Packaging a workflow as a plugin: skills, custom commands and marketplace install"
+  - 'Anthropic, CCDV-F module 3 — Packaging a workflow as a plugin: skills, custom commands and marketplace install'
 ---
 
 ## Question

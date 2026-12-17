@@ -3,7 +3,7 @@ tags: [theme:ccdv-f, theme:caching, type:piege, niveau:fondation, lang:agnostiqu
 status: draft
 author: adrien
 sources:
-  - "Anthropic, CCDV-F module 3 — Building and configuring an MCP server: transport, scope and the GitHub server"
+  - 'Anthropic, CCDV-F module 3 — Building and configuring an MCP server: transport, scope and the GitHub server'
 ---
 
 ## Question
