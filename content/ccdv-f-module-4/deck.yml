@@ -1,0 +1,8 @@
+title: CCDV-F — Module 4
+description: >-
+  Production engineering pour la certification Claude Certified Developer
+  Foundations : evals et judges, testing et tracing, failure handling, model
+  selection, cost, orchestration et security.
+maintainers:
+  - adrien
+order: 6
