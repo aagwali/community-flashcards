@@ -1,0 +1,9 @@
+title: CCDV-F — Module 5
+description: >-
+  Accelerators et IP contribution pour la certification Claude Certified
+  Developer Foundations : packaging for reuse, contributing back, requirements
+  et lifecycle, deployment et versioning, comparing platforms et trust
+  boundaries.
+maintainers:
+  - adrien
+order: 7
