@@ -12,4 +12,4 @@ Tu veux qu'aucune session ne puisse éditer `config/prod/`, quel que soit le per
 
 ## Réponse
 
-Un hook **`PreToolUse`**, avec un matcher sur les outils d'édition : il s'exécute **avant** l'appel, l'examine, et **sort avec le code 2** pour le bloquer, en écrivant la raison sur **stderr**, que l'agent voit comme feedback. La contrainte s'applique à chaque appel de chaque session, quel que soit le mode. La confusion à éviter : compter sur une consigne de `CLAUDE.md` pour un contrôle d'accès.
+Un hook **`PreToolUse`**, avec un matcher sur les tools d'édition : il s'exécute **avant** l'appel, l'examine, et **sort avec le code 2** pour le bloquer, en écrivant la raison sur **stderr**, que l'agent voit comme feedback. La contrainte s'applique à chaque appel de chaque session, quel que soit le mode. La confusion à éviter : compter sur une consigne de `CLAUDE.md` pour un contrôle d'accès.

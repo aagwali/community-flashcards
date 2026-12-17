@@ -12,4 +12,4 @@ Un collègue place la vérification « interdit d'éditer `config/prod/` » dans
 
 ## Réponse
 
-`PostToolUse` s'exécute **après** l'appel : l'outil a déjà agi, le hook **ne peut pas le bloquer**. C'est la place des effets de bord (formatter, tests, audit log). Le blocage se fait en **`PreToolUse`**. La confusion à éviter : croire qu'un code de sortie bloquant suffit, quel que soit l'événement.
+`PostToolUse` s'exécute **après** l'appel : le tool a déjà agi, le hook **ne peut pas le bloquer**. C'est la place des effets de bord (formatter, tests, audit log). Le blocage se fait en **`PreToolUse`**. La confusion à éviter : croire qu'un code de sortie bloquant suffit, quel que soit l'événement.

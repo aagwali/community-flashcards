@@ -1,8 +1,9 @@
 title: CCDV-F — Module 3
 description: >-
   Claude Code pour la certification Claude Certified Developer Foundations :
-  permission modes, settings, human gate, CLAUDE.md, rules files, hooks et
-  subagents.
+  permission modes, settings, human gate, CLAUDE.md, rules files, hooks,
+  subagents, Skills et plugins, MCP servers, prompt caching et intégration
+  enterprise.
 maintainers:
   - adrien
 order: 5

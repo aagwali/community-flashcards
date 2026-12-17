@@ -12,4 +12,4 @@ Un job de CI lance Claude Code en `dontAsk` avec une allow rule sur `Bash(npm te
 
 ## Réponse
 
-`dontAsk` **auto-approuve seulement les outils d'une allow rule et les commandes en lecture seule, et refuse tout le reste**, sans file de confirmation : le `git push` est refusé, sans qu'on te le demande. Il est fait pour la CI et les scripts verrouillés. La confusion à éviter : le prendre pour un mode de confort, alors qu'il restreint au lieu d'alléger les prompts du travail interactif.
+`dontAsk` **auto-approuve seulement les tools d'une allow rule et les commandes en lecture seule, et refuse tout le reste**, sans file de confirmation : le `git push` est refusé, sans qu'on te le demande. Il est fait pour la CI et les scripts verrouillés. La confusion à éviter : le prendre pour un mode de confort, alors qu'il restreint au lieu d'alléger les prompts du travail interactif.
